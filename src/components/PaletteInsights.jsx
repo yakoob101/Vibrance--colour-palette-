@@ -57,14 +57,17 @@ function TuningSlider({ slider, value, onChange, accent }) {
   return (
     <div className="rounded-xl border border-white/[0.06] bg-white/[0.025] p-3">
       <div className="flex items-center justify-between gap-2">
-        <span className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-[0.14em] text-white/50">
+        <span
+          className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-[0.14em] text-white/55"
+          title={slider.hint}
+        >
           <Icon size={11} />
           {slider.label}
         </span>
         <span
           className={
             neutral
-              ? 'font-mono text-[11px] font-semibold text-white/35'
+              ? 'font-mono text-[11px] font-semibold text-white/45'
               : 'font-mono text-[11px] font-semibold text-white/80'
           }
         >
@@ -82,7 +85,6 @@ function TuningSlider({ slider, value, onChange, accent }) {
         className="vibrance-range mt-2.5 w-full"
         style={{ '--range-accent': accent }}
       />
-      <p className="mt-1.5 text-[10px] leading-4 text-white/35">{slider.hint}</p>
     </div>
   );
 }
@@ -100,20 +102,20 @@ export default function PaletteInsights({
   const tuned = SLIDERS.some((slider) => tuning[slider.key] !== 50);
 
   return (
-    <div className="rounded-[1.8rem] border border-white/[0.08] bg-white/[0.025] p-5">
+    <div className="rounded-[1.6rem] border border-white/[0.08] bg-white/[0.025] p-5">
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div>
-          <p className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.15em] text-white/45">
+          <p className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.15em] text-white/55">
             <span
               className="flex h-7 w-7 items-center justify-center rounded-lg border border-white/10"
               style={{ backgroundColor: withAlpha(accent, 0.12), color: accent }}
             >
               <Activity size={14} />
             </span>
-            Palette intelligence
+            Fine-tune
           </p>
-          <p className="mt-2 text-xs text-white/55">
-            Tune the live palette with sliders. Locked colors stay fixed.
+          <p className="mt-2 text-xs text-white/60">
+            Adjust the live palette. Locked colors stay fixed.
           </p>
         </div>
 
@@ -143,8 +145,8 @@ export default function PaletteInsights({
 
       <div className="mt-3 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-white/[0.06] bg-white/[0.025] px-3 py-2.5">
         <div className="flex items-center gap-2">
-          <Palette size={12} className="text-white/45" />
-          <span className="text-[11px] font-bold uppercase tracking-[0.16em] text-white/45">
+          <Palette size={12} className="text-white/55" />
+          <span className="text-[11px] font-bold uppercase tracking-[0.16em] text-white/55">
             Detected traits
           </span>
         </div>
@@ -162,10 +164,10 @@ export default function PaletteInsights({
               </span>
             ))
           ) : (
-            <span className="text-[11px] text-white/40">No strong design signal</span>
+            <span className="text-[11px] text-white/55">No strong design signal</span>
           )}
         </div>
-        <span className="font-mono text-[11px] font-semibold text-white/40">
+        <span className="font-mono text-[11px] font-semibold text-white/55">
           {metrics.contrastRatio.toFixed(1)}:1 · {Math.round(metrics.hueSpread)}°
         </span>
       </div>

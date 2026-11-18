@@ -1,13 +1,12 @@
 import {
   Blend,
-  Download,
   Image,
   Library,
   Palette,
   SwatchBook,
   Upload,
 } from 'lucide-react';
-import { Button, IconButton, cx } from './ui';
+import { IconButton, cx } from './ui';
 
 const TABS = [
   { id: 'studio', label: 'Studio', icon: Palette },
@@ -23,7 +22,6 @@ export default function Header({
   onOpenLibrary,
   onOpenSwatches,
   onOpenImport,
-  onOpenExport,
 }) {
   return (
     <header className="sticky top-0 z-50 border-b border-white/[0.06] bg-[#09090d]/78 backdrop-blur-2xl">
@@ -58,13 +56,14 @@ export default function Header({
                 onClick={() => onTabChange(tab.id)}
                 className={cx(
                   'flex h-8 shrink-0 items-center gap-1.5 rounded-lg px-2.5 text-[11px] font-semibold transition-all duration-200 sm:px-3',
+                  'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50',
                   active
                     ? 'bg-white text-[#0a0a0f] shadow-sm'
                     : 'text-white/55 hover:bg-white/[0.05] hover:text-white/80',
                 )}
               >
                 <Icon size={13} />
-                <span className="hidden xs:inline sm:inline">{tab.label}</span>
+                <span className="hidden sm:inline">{tab.label}</span>
               </button>
             );
           })}
@@ -74,7 +73,7 @@ export default function Header({
           <button
             type="button"
             onClick={onOpenLibrary}
-            className="relative flex h-10 items-center gap-1.5 rounded-xl border border-white/[0.08] bg-white/[0.03] px-2.5 text-[11px] font-semibold text-white/70 transition-colors hover:border-white/15 hover:text-white"
+            className="relative flex h-10 items-center gap-1.5 rounded-xl border border-white/[0.08] bg-white/[0.03] px-2.5 text-[11px] font-semibold text-white/70 transition-colors hover:border-white/15 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50"
           >
             <Library size={14} />
             <span className="hidden lg:inline">Library</span>
@@ -87,7 +86,7 @@ export default function Header({
           <button
             type="button"
             onClick={onOpenSwatches}
-            className="relative flex h-10 items-center gap-1.5 rounded-xl border border-white/[0.08] bg-white/[0.03] px-2.5 text-[11px] font-semibold text-white/70 transition-colors hover:border-white/15 hover:text-white"
+            className="relative flex h-10 items-center gap-1.5 rounded-xl border border-white/[0.08] bg-white/[0.03] px-2.5 text-[11px] font-semibold text-white/70 transition-colors hover:border-white/15 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50"
           >
             <SwatchBook size={14} />
             <span className="hidden xl:inline">Swatches</span>
@@ -100,10 +99,6 @@ export default function Header({
           <IconButton label="Import palette" variant="solid" size="md" onClick={onOpenImport}>
             <Upload size={15} />
           </IconButton>
-          <Button variant="secondary" size="md" onClick={onOpenExport} className="px-3">
-            <Download size={15} />
-            <span className="hidden lg:inline">Export</span>
-          </Button>
         </div>
       </div>
     </header>

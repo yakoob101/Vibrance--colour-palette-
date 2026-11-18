@@ -257,7 +257,7 @@ export default function PaletteToolbar({
           <span>Build from scratch</span>
         </Button>
 
-        <p className="hidden items-center gap-1.5 text-[11px] font-medium text-white/40 sm:flex">
+        <p className="hidden items-center gap-1.5 text-[11px] font-medium text-white/55 sm:flex">
           Start with one color and fill the rest of the palette.
         </p>
       </div>

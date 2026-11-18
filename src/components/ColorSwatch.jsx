@@ -196,6 +196,7 @@ export default function ColorSwatch({
     return (
       <article
         onClick={handleOpen}
+        title="Open shades"
         className="group absolute flex cursor-pointer flex-col overflow-hidden p-2.5 text-left transition-all duration-300 ease-out hover:z-10 hover:brightness-105 sm:p-3.5"
         style={{
           left: `${region.x}%`,
@@ -239,6 +240,7 @@ export default function ColorSwatch({
     return (
       <article
         onClick={handleOpen}
+        title="Open shades"
         className="group flex min-h-[82px] cursor-pointer items-center gap-3 overflow-hidden border-0 px-4 py-3 transition-all duration-200 hover:brightness-105 sm:gap-4 sm:px-5"
         style={{ backgroundColor: color.hex, color: contrast }}
       >
@@ -277,6 +279,7 @@ export default function ColorSwatch({
     return (
       <article
         onClick={handleOpen}
+        title="Open shades"
         className="group relative min-h-[200px] cursor-pointer overflow-hidden p-4 transition-all duration-200 hover:brightness-105"
         style={{
           backgroundColor: color.hex,
@@ -316,6 +319,7 @@ export default function ColorSwatch({
     return (
       <article
         onClick={handleOpen}
+        title="Open shades"
         className="group relative flex min-h-[280px] cursor-pointer flex-col overflow-hidden p-4 text-left transition-all duration-200 hover:brightness-105 sm:min-h-[320px]"
         style={{
           backgroundColor: color.hex,
@@ -345,6 +349,7 @@ export default function ColorSwatch({
   return (
     <article
       onClick={handleOpen}
+      title="Open shades"
       className="group relative flex min-h-[390px] min-w-[150px] flex-1 basis-[150px] cursor-pointer flex-col overflow-hidden border border-white/[0.05] first:rounded-l-[1.6rem] last:rounded-r-[1.6rem] md:min-h-[460px]"
       style={{ backgroundColor: color.hex, color: contrast }}
     >

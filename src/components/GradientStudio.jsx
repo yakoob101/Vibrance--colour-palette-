@@ -306,7 +306,7 @@ export default function GradientStudio({ colors, onCopyText, onNotify }) {
       />
 
       <div className="mt-6 grid gap-4 lg:grid-cols-[0.88fr_1.12fr]">
-        <div className="rounded-[1.8rem] border border-white/[0.08] bg-white/[0.025] p-5">
+        <div className="rounded-[1.6rem] border border-white/[0.08] bg-white/[0.025] p-5">
           <div className="grid grid-cols-3 gap-1 rounded-xl border border-white/[0.08] bg-black/15 p-1 sm:grid-cols-4">
             {TYPES.map((mode) => (
               <button
@@ -517,7 +517,7 @@ export default function GradientStudio({ colors, onCopyText, onNotify }) {
           </div>
         </div>
 
-        <div className="flex h-full flex-col overflow-hidden rounded-[1.8rem] border border-white/[0.08] bg-white/[0.025]">
+        <div className="flex h-full flex-col overflow-hidden rounded-[1.6rem] border border-white/[0.08] bg-white/[0.025]">
           <div
             className="relative flex min-h-[360px] flex-1 items-end overflow-hidden p-6 sm:min-h-[440px]"
             style={{ backgroundColor: gradient.backgroundColor, color: previewContrast }}

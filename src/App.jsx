@@ -173,13 +173,13 @@ function StudioView({
       />
 
       <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-white/[0.06] bg-white/[0.02] px-4 py-3">
-        <div className="flex items-center gap-2 text-[11px] font-medium text-white/45">
+        <div className="flex items-center gap-2 text-[11px] font-medium text-white/55">
           <Keyboard size={13} />
           <span>
             Press <span className="rounded border border-white/10 bg-white/[0.05] px-1.5 py-0.5 font-mono text-[11px] text-white/70">Space</span> anywhere outside a field to regenerate.
           </span>
         </div>
-        <div className="flex items-center gap-2 text-[11px] font-medium text-white/40">
+        <div className="flex items-center gap-2 text-[11px] font-medium text-white/55">
           <Sparkles size={12} />
           Locked colors survive every generation.
         </div>
@@ -570,7 +570,6 @@ export default function App() {
           onOpenLibrary={openLibrary}
           onOpenSwatches={openSwatches}
           onOpenImport={openImport}
-          onOpenExport={openExport}
         />
 
         <main className="mx-auto max-w-[1600px] px-4 pb-20 pt-6 sm:px-6 sm:pt-8 lg:px-8">
@@ -627,10 +626,8 @@ export default function App() {
         </main>
 
         <footer className="relative mx-auto max-w-[1600px] px-4 pb-8 sm:px-6 lg:px-8">
-          <div className="flex flex-col gap-2 border-t border-white/[0.06] pt-5 text-[11px] text-white/38 sm:flex-row sm:items-center sm:justify-between">
-              <p className="font-mono">
-                {colors.length} colors · {detectedMood} · {format} · localStorage synced
-              </p>
+          <div className="border-t border-white/[0.06] pt-5 font-mono text-[11px] text-white/55">
+            {colors.length} colors · {detectedMood} · {format}
           </div>
         </footer>
       </div>

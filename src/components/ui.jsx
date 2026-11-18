@@ -105,6 +105,7 @@ export function FilterChip({ active, children, onClick, className = '' }) {
       onClick={onClick}
       className={cx(
         'inline-flex h-10 items-center rounded-xl border px-3 text-xs font-semibold transition-all duration-200',
+        'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/60 focus-visible:ring-offset-2 focus-visible:ring-offset-[#09090d]',
         active
           ? 'border-white/80 bg-white text-[#0a0a0f]'
           : 'border-white/10 bg-white/[0.04] text-white/70 hover:border-white/20 hover:text-white',

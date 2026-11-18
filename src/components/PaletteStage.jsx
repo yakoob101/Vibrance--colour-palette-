@@ -194,22 +194,22 @@ export default function PaletteStage({
 
   const canvasClass = {
     columns:
-      'flex w-full overflow-x-auto overflow-y-hidden rounded-[1.7rem] border border-white/[0.06] bg-white/[0.025] p-1.5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden',
+      'flex w-full overflow-x-auto overflow-y-hidden rounded-[1.6rem] border border-white/[0.06] bg-white/[0.025] p-1.5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden',
     strips:
-      'flex flex-col overflow-hidden rounded-[1.7rem] border border-white/[0.06] bg-white/[0.025]',
+      'flex flex-col overflow-hidden rounded-[1.6rem] border border-white/[0.06] bg-white/[0.025]',
     grid:
-      'grid min-h-[470px] auto-rows-fr overflow-hidden rounded-[1.7rem] border border-white/[0.06] bg-white/[0.025]',
+      'grid min-h-[470px] auto-rows-fr overflow-hidden rounded-[1.6rem] border border-white/[0.06] bg-white/[0.025]',
     cards:
-      'grid min-h-[470px] auto-rows-fr overflow-hidden rounded-[1.7rem] border border-white/[0.06] bg-white/[0.025]',
+      'grid min-h-[470px] auto-rows-fr overflow-hidden rounded-[1.6rem] border border-white/[0.06] bg-white/[0.025]',
     random:
-      'relative h-[460px] w-full overflow-hidden rounded-[1.7rem] border border-white/[0.06] bg-white/[0.025] sm:h-[540px]',
+      'relative h-[460px] w-full overflow-hidden rounded-[1.6rem] border border-white/[0.06] bg-white/[0.025] sm:h-[540px]',
   };
 
   return (
     <div>
       <div className="mb-3 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <div className="flex items-center gap-2">
-          <span className="text-[11px] font-bold uppercase tracking-[0.15em] text-white/45">
+          <span className="text-[11px] font-bold uppercase tracking-[0.15em] text-white/55">
             Presentation
           </span>
           <div
@@ -233,6 +233,7 @@ export default function PaletteStage({
                   title={mode.label}
                   className={cx(
                     'flex h-8 items-center gap-1.5 rounded-lg px-2 text-[11px] font-semibold transition-all duration-200',
+                    'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50',
                     active
                       ? 'bg-white text-[#0a0a0f] shadow-sm'
                       : 'text-white/60 hover:bg-white/[0.06] hover:text-white',
@@ -250,13 +251,13 @@ export default function PaletteStage({
             <button
               type="button"
               onClick={shuffleLayout}
-              className="inline-flex h-10 items-center gap-1.5 rounded-xl border border-white/[0.1] bg-white/[0.05] px-2.5 text-[11px] font-semibold text-white/70 transition-colors hover:border-white/20 hover:text-white"
+              className="inline-flex h-10 items-center gap-1.5 rounded-xl border border-white/[0.1] bg-white/[0.05] px-2.5 text-[11px] font-semibold text-white/70 transition-colors hover:border-white/20 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50"
             >
               <Shuffle size={12} />
               Shuffle layout
             </button>
           ) : null}
-          <p className="text-[11px] font-medium uppercase tracking-[0.16em] text-white/40">
+          <p className="hidden text-[11px] font-medium uppercase tracking-[0.16em] text-white/50 lg:block">
             Scroll over the mode tabs to switch views
           </p>
         </div>

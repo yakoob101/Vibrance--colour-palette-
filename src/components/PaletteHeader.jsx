@@ -15,7 +15,7 @@ export default function PaletteHeader({
   return (
     <div className="flex flex-col gap-5 xl:flex-row xl:items-start xl:justify-between">
       <div className="min-w-0 flex-1">
-        <div className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.16em] text-white/45">
+        <div className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.16em] text-white/55">
           <Sparkles size={11} />
           Active palette
         </div>
@@ -24,7 +24,8 @@ export default function PaletteHeader({
           onChange={(event) => onUpdateMeta({ name: event.target.value })}
           aria-label="Palette name"
           spellCheck="false"
-          className="mt-2 w-full max-w-2xl truncate border-0 bg-transparent p-0 text-3xl font-semibold tracking-[-0.055em] text-white outline-none placeholder:text-white/35 sm:text-4xl"
+          title="Click to rename"
+          className="mt-2 w-full max-w-2xl truncate border-b border-transparent bg-transparent pb-1 text-3xl font-semibold tracking-[-0.055em] text-white outline-none transition-colors placeholder:text-white/40 hover:border-white/15 focus:border-white/35 sm:text-4xl"
           placeholder="Name this palette"
         />
         <div className="mt-3 flex flex-wrap items-center gap-1.5">
